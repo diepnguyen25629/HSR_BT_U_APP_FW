@@ -1,0 +1,9 @@
+10:13:49 DEBUG : Logs will be stored at 'D:/FPGA/Project/vitis_workspace/INTINS_HSR_BT_U_MB_FW_APP/INTINS_HSR_BT_U_MB_FW_APP/IDE.log'.
+10:13:51 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\FPGA\Project\vitis_workspace\INTINS_HSR_BT_U_MB_FW_APP\INTINS_HSR_BT_U_MB_FW_APP\temp_xsdb_launch_script.tcl
+10:13:52 INFO  : Registering command handlers for Vitis TCF services
+10:13:52 INFO  : Platform repository initialization has completed.
+10:13:55 INFO  : XSCT server has started successfully.
+10:13:55 INFO  : Successfully done setting XSCT server connection channel  
+10:13:55 INFO  : plnx-install-location is set to ''
+10:13:55 INFO  : Successfully done query RDI_DATADIR 
+10:13:55 INFO  : Successfully done setting workspace for the tool. 

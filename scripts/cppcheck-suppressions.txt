@@ -1,0 +1,16 @@
+# cppcheck suppressions for STM32 embedded firmware
+# Format: suppression-id[:file-pattern[:line]]
+
+# HAL headers are not on cppcheck search path
+missingIncludeSystem
+
+# HAL weak callbacks are called by HAL interrupt dispatchers,
+# not directly by user code - cppcheck cannot see the call sites
+unusedFunction
+
+# Linux kernel style requires declarations at the top of a block (C89 style).
+# cppcheck's variableScope conflicts with checkpatch LINE_SPACING rule.
+variableScope
+
+constParameterPointer
+constVariablePointer

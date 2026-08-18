@@ -1,0 +1,7 @@
+# Development tools
+#
+# Setup (one-time):
+#   sudo apt install python3-pip   # if pip not available
+#   pip install -r scripts/requirements.txt
+#
+clang-format==18.1.8
